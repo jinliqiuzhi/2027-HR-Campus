@@ -1,8 +1,8 @@
 # 2027 人力资源校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的人力资源方向的校招岗位，共 169 个，每天自动更新。
+最近 30 天企业官网新发布的人力资源方向的校招岗位，共 154 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_hr_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,14 +50,14 @@
 
 ## 目录
 
-- [人力资源专员/助理](#人力资源专员助理)（82）
-- [招聘](#招聘)（23）
-- [培训](#培训)（11）
-- [薪酬绩效](#薪酬绩效)（8）
-- [组织发展](#组织发展)（8）
-- [HRBP](#hrbp)（6）
+- [人力资源专员/助理](#人力资源专员助理)（77）
+- [招聘](#招聘)（22）
+- [培训](#培训)（10）
+- [薪酬绩效](#薪酬绩效)（6）
+- [组织发展](#组织发展)（6）
 - [企业文化](#企业文化)（4）
 - [人力资源经理/主管](#人力资源经理主管)（4）
+- [HRBP](#hrbp)（2）
 - [其他](#其他)（23）
 
 ## 人力资源专员/助理
@@ -74,6 +74,7 @@
 | 中国平安 | 济南分公司应届生 | 济南 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1210163.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 伊利 | 伊利2027届校招-人力培训生（婴幼儿北京） | 北京 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1208554.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 湖南宝山有色金属矿业 | 人力资源专员 | 郴州 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1210476.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中国邮电器材集团 | 组织人事岗(J21046) | 北京 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1216996.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 中国电信南宁分公司 | 人力资源管理（南宁） | 南宁 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1208009.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 中国电信南宁分公司 | 人力资源管理（南宁） | 南宁 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1206917.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 西安奕斯伟材料科技 | 【2027校园招聘】人力资源专员（合肥）(J10362) | 合肥 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1207576.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
@@ -140,12 +141,6 @@
 | 江西鼎乐科技 | 人事人员 | 南昌 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1162650.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 江西鼎乐科技 | 人事助理 | 南昌 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1162648.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 江西辉煌铝业 | 人事人员 | 南昌 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1162621.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
-| 金蝶国际 | 管培生·人力资源方向 | 深圳 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1160936.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
-| 中汇人寿保险 | 组织人事类 | 北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160999.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
-| 中汇人寿保险股份有限公司广东分公司 | 组织人事类 | 广州 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160994.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
-| 中汇人寿保险股份有限公司青岛分公司 | 组织人事类 | 青岛 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160986.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
-| 中汇人寿保险股份有限公司河北分公司 | 组织人事类 | 石家庄 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160979.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
-| 中汇人寿保险股份有限公司吉林分公司 | 组织人事类 | 长春、吉林、延边朝鲜族自治州 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160976.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 
 ## 招聘
 
@@ -173,7 +168,6 @@
 | 深圳新宙邦科技 | 招聘专员(J10150) | — | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1173405.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E6%8B%9B%E8%81%98) |
 | 象屿股份 | 象屿股份总部人力管培生（招聘与HRBP方向）(J17960) | 厦门 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1169584.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E6%8B%9B%E8%81%98) |
 | 锐捷网络 | 校园招聘HR | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165592.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E6%8B%9B%E8%81%98) |
-| 九号公司 | 招聘专员（集团-人力行政） | 北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160902.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E6%8B%9B%E8%81%98) |
 
 ## 培训
 
@@ -182,7 +176,6 @@
 | 中国平安 | 27届辽宁分公司综合管培生 | 沈阳 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1212073.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E5%9F%B9%E8%AE%AD) |
 | 泰康人寿保险有限责任公司湖北分公司 | 2027年校园招聘培训管理岗 | 武汉 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1210454.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E5%9F%B9%E8%AE%AD) |
 | 泰康人寿保险有限责任公司湖北分公司 | 2027年校园招聘培训管理岗 | 武汉 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1192751.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E5%9F%B9%E8%AE%AD) |
-| 吉利汽车集团 | 企业文化培训岗 | 宁波 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1186764.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E5%9F%B9%E8%AE%AD) |
 | 深圳市章阁仪器 | 人力资源助理（2027届）(J10577) | 深圳 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1191380.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E5%9F%B9%E8%AE%AD) |
 | 雄安人才服务 | 培训管理辅助岗（见习） | — | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1186272.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E5%9F%B9%E8%AE%AD) |
 | 新和成 | 人事培训专员（2027）(J12228) | 绍兴 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1191525.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E5%9F%B9%E8%AE%AD) |
@@ -201,8 +194,6 @@
 | 上海电力 | 上电投资-境外人资管理 | 上海 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1196976.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E8%96%AA%E9%85%AC%E7%BB%A9%E6%95%88) |
 | 温州民商银行 | 薪酬绩效管理岗 | 温州 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1188148.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E8%96%AA%E9%85%AC%E7%BB%A9%E6%95%88) |
 | 正泰安能数字能源 | 薪酬绩效管培生 | 杭州 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165824.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E8%96%AA%E9%85%AC%E7%BB%A9%E6%95%88) |
-| 金诚信矿业管理股份有限公司北京分公司 | 人力资源专员 | 甘孜藏族自治州、海西蒙古族藏族自治州、赤峰 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160327.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E8%96%AA%E9%85%AC%E7%BB%A9%E6%95%88) |
-| 铜陵有色金属集团股份有限公司冬瓜山铜矿 | 企业管理 | 铜陵 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158940.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E8%96%AA%E9%85%AC%E7%BB%A9%E6%95%88) |
 
 ## 组织发展
 
@@ -214,19 +205,6 @@
 | 四方继保 | 人力资源管培生-人才发展方向(J14097) | 北京 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1191099.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E7%BB%84%E7%BB%87%E5%8F%91%E5%B1%95) |
 | 启明信息 | 人才发展管理师-储备【2027校园招聘】 | 长春 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1185175.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E7%BB%84%E7%BB%87%E5%8F%91%E5%B1%95) |
 | 北京世纪好未来教育科技 | 27校招-HR青藤计划-人力管培生 | 北京 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1175949.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E7%BB%84%E7%BB%87%E5%8F%91%E5%B1%95) |
-| 中汇人寿保险股份有限公司上海分公司 | 组织人事类 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161010.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E7%BB%84%E7%BB%87%E5%8F%91%E5%B1%95) |
-| 中汇人寿保险股份有限公司北京分公司 | 组织人事类 | 北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160973.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E7%BB%84%E7%BB%87%E5%8F%91%E5%B1%95) |
-
-## HRBP
-
-| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
-|---|---|---|---|---|---|
-| 北电数智 | HRBP岗 | 北京 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1186216.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=HRBP) |
-| 蜂巢能源 | 校招-HRBP | 南京 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1173233.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=HRBP) |
-| 绿源集团控股 | HRBP(J11381) | 金华 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1161676.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=HRBP) |
-| 绿源集团控股 | HRBP(J11393) | 金华 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161696.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=HRBP) |
-| 绿源集团控股 | HRBP(J11379) | 金华 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161698.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=HRBP) |
-| 中际旭创 | HRBP | 成都 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160965.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=HRBP) |
 
 ## 企业文化
 
@@ -246,11 +224,19 @@
 | 国家电投集团河南电力 | 人力资源管理 | 周口 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1196997.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%BB%8F%E7%90%86%2F%E4%B8%BB%E7%AE%A1) |
 | 上海电力 | 新疆臻元人资管理 | — | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1196977.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E7%BB%8F%E7%90%86%2F%E4%B8%BB%E7%AE%A1) |
 
+## HRBP
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 北电数智 | HRBP岗 | 北京 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1186216.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=HRBP) |
+| 蜂巢能源 | 校招-HRBP | 南京 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1173233.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=HRBP) |
+
 ## 其他
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
 | 中核同心防护科技 | 中核同心-人力资源管理岗(J31750) | 吴忠 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215938.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=other) |
+| 中央广播电视总台 | 人事管理1人 | 北京 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216964.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=other) |
 | 天津港集装箱码头 | 人力管理见习员 | 天津 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215138.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=other) |
 | 天津港集装箱码头 | 人力管理见习员 | 天津 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215115.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=other) |
 | 伊利 | 2027届校招-人力培训生（婴幼儿金泽伊利） | 呼和浩特 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213070.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=other) |
@@ -272,7 +258,6 @@
 | 东风汽车 | 计算机类相关专业-人事共享 | 武汉 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1170482.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=other) |
 | 王老吉饮料集团 | 【27校招】管培生-人力资源管理 | 广州 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1169804.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=other) |
 | 江西佳时特数控 | 人力资源管培生 | 南昌 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1162686.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=other) |
-| 中汇人寿保险股份有限公司四川分公司 | 组织人事类 | 成都 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160991.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_campus&utm_content=other) |
 
 ## 说明
 
