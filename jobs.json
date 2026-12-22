@@ -1,7 +1,556 @@
 {
-  "updated": "2026-12-21",
-  "from": "2026-11-22",
+  "updated": "2026-12-22",
+  "from": "2026-11-23",
   "jobs": [
+    {
+      "id": 1218219,
+      "title": "综合管培生(J12623)",
+      "company": "北京高能时代环境技术股份有限公司",
+      "brand": "北京高能时代环境技术",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/XCchh4hGij83qmvGq23d4QM.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://bgechina1.zhiye.com/social/detail?jobAdId=5cb755a9-7593-408d-8e7d-19e17577c1bf",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "人力资源",
+      "category_l3": "人力资源专员/助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "英语",
+        "法语",
+        "软件工程",
+        "工程管理",
+        "工商管理",
+        "财务管理",
+        "人力资源管理"
+      ],
+      "graduation_requirement": "学历：统招本科及以上学历；主招 2026 届毕业生，2027 届优秀在校生条件可放宽（可先实习、表现合格转正）。",
+      "major_requirement": "专业：人力资源、工商管理、国际贸易、工程管理、软件工程、财务管理、英语、法语等相关专业均可投递。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "文字功底",
+        "独立起草通知、纪要、制度条款",
+        "Excel（函数、数据透视）",
+        "Word",
+        "PPT"
+      ],
+      "posted_at": "2026-12-21T11:00:30",
+      "first_seen_at": "2026-12-21T19:59:14.507663",
+      "last_seen_at": "2026-12-21T20:00:37.939607"
+    },
+    {
+      "id": 1217608,
+      "title": "人力资源部-人才管理",
+      "company": "中色矿用助剂化工（铁岭）有限公司",
+      "brand": "中色矿用助剂化工",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232411729290594449",
+      "status": "open",
+      "cities": [
+        "铁岭"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "辽宁",
+          "city": "铁岭"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "人力资源",
+      "category_l3": "组织发展",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 9000,
+      "skills": [
+        "数据分析能力"
+      ],
+      "posted_at": "2026-12-21T08:00:00",
+      "first_seen_at": "2026-12-21T19:19:40.928312",
+      "last_seen_at": "2026-12-21T20:20:08.846352"
+    },
+    {
+      "id": 1217503,
+      "title": "人力资源部-人才管理",
+      "company": "中色矿用助剂化工（铁岭）有限公司",
+      "brand": "中色矿用助剂化工",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232411729290594449",
+      "status": "open",
+      "cities": [
+        "铁岭"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "辽宁",
+          "city": "铁岭"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "人力资源",
+      "category_l3": "组织发展",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 9000,
+      "skills": [
+        "数据分析能力",
+        "沟通协调能力",
+        "组织策划能力"
+      ],
+      "posted_at": "2026-12-21T08:00:00",
+      "first_seen_at": "2026-12-21T19:15:04.915031",
+      "last_seen_at": "2026-12-21T20:27:14.679184"
+    },
+    {
+      "id": 1217739,
+      "title": "人力资源专员",
+      "company": "云南锡业新材料有限公司",
+      "brand": "云南锡业新材料",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232413798290426002",
+      "status": "open",
+      "cities": [
+        "郴州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "郴州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "人力资源",
+      "category_l3": "人力资源专员/助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "人力资源管理",
+        "劳动与社会保障"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科及以上，人力资源管理、劳动与社会保障专业相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "人力资源相关法律法规",
+        "人力资源管理理论知识",
+        "办公软件",
+        "沟通协调能力",
+        "组织能力",
+        "写作能力"
+      ],
+      "posted_at": "2026-12-21T07:32:20",
+      "first_seen_at": "2026-12-21T19:23:23.558929",
+      "last_seen_at": "2026-12-21T19:25:27.826824"
+    },
+    {
+      "id": 1219423,
+      "title": "人事专员（2027届）",
+      "company": "康恒环境",
+      "brand": "康恒环境",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/qzwJj2qEno51LIzYb3bSTjL.jpg",
+      "company_tags": [],
+      "url": "https://shsus.zhiye.com/campus/detail?jobAdId=433fc7ea-e4f8-49f7-a78b-ef80a6d3a1aa",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "人力资源",
+      "category_l3": "人力资源专员/助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "工商管理",
+        "人力资源管理",
+        "公共事业管理",
+        "行政管理"
+      ],
+      "graduation_requirement": "人事专员（2027届）",
+      "major_requirement": "本科及以上学历，人力资源、行政管理、公共事业管理、工商管理等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语CET-6",
+        "阅读及交流能力"
+      ],
+      "posted_at": "2026-12-21T05:27:52",
+      "first_seen_at": "2026-12-21T22:27:13.078718",
+      "last_seen_at": "2026-12-21T22:28:16.965697"
+    },
+    {
+      "id": 1218283,
+      "title": "2027届校招上海振华重工集团总部-组织人事岗(J49553)",
+      "company": "上海振华重工（集团）股份有限公司",
+      "brand": "上海振华重工",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Rb9Nj1qiVxT2XcE4U3OtsWw.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://ccccltd.zhiye.com/campus/detail?jobAdId=0f77824a-9cb4-480d-b034-a4c6ad8a954c",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "人力资源",
+      "category_l3": "人力资源专员/助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [
+        "统计学类",
+        "人力资源管理"
+      ],
+      "graduation_requirement": "2027届校招上海振华重工集团总部-组织人事岗(J49553)\n学历：本科及以上应届毕业生，人力资源、劳动保障、财会、统计、经管类等相关专业优先。",
+      "major_requirement": "学历：本科及以上应届毕业生，人力资源、劳动保障、财会、统计、经管类等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Excel"
+      ],
+      "posted_at": "2026-12-21T01:58:53",
+      "first_seen_at": "2026-12-21T20:05:35.813287",
+      "last_seen_at": "2026-12-21T20:07:24.058544"
+    },
+    {
+      "id": 1217777,
+      "title": "经管培优-人力资源管理岗",
+      "company": "国家电投集团水电股份有限公司",
+      "brand": "国家电投集团水电",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ht6xy1UPw3l2c4Phx2sGGAI.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232372387356608655",
+      "status": "open",
+      "cities": [
+        "重庆"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "重庆",
+          "city": "重庆"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "人力资源",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "人力资源管理"
+      ],
+      "graduation_requirement": "应届毕业生，要求学业成绩、学术成果优异；",
+      "major_requirement": "硕士研究生及以上学历，工商管理学人力资源方向相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-21T01:32:16",
+      "first_seen_at": "2026-12-21T19:24:56.844609",
+      "last_seen_at": "2026-12-21T19:37:19.027668"
+    },
+    {
+      "id": 1217703,
+      "title": "经管培优-人力资源管理岗",
+      "company": "国家电投集团水电股份有限公司",
+      "brand": "国家电投集团水电",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ht6xy1UPw3l2c4Phx2sGGAI.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232372387356608655",
+      "status": "open",
+      "cities": [
+        "重庆"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "重庆",
+          "city": "重庆"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "人力资源",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "人力资源管理"
+      ],
+      "graduation_requirement": "应届毕业生，要求学业成绩、学术成果优异；",
+      "major_requirement": "硕士研究生及以上学历，工商管理学人力资源方向相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-21T01:32:16",
+      "first_seen_at": "2026-12-21T19:21:42.334429",
+      "last_seen_at": "2026-12-21T19:43:13.428031"
+    },
+    {
+      "id": 1218911,
+      "title": "上海振华重工集团总部-组织人事岗（2027届校招）",
+      "company": "上海振华重工（集团）股份有限公司",
+      "brand": "上海振华重工",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/10jviu2Po5PR1Qz4A83sm8pr.png",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232370391169894540",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "人力资源",
+      "category_l3": "薪酬绩效",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "统计学类",
+        "人力资源管理"
+      ],
+      "graduation_requirement": "上海振华重工集团总部-组织人事岗（2027届校招）\n学历：本科及以上应届毕业生，人力资源、劳动保障、财会、统计、经管类等相关专业优先。",
+      "major_requirement": "本科及以上应届毕业生，人力资源、劳动保障、财会、统计、经管类等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Excel"
+      ],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-21T20:56:22.838487",
+      "last_seen_at": "2026-12-21T20:59:22.521698"
+    },
+    {
+      "id": 1218836,
+      "title": "人力资源绩效管理岗",
+      "company": "中国环球租赁有限公司",
+      "brand": "中国环球租赁",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2Lf9TSnLKvs3aKhqQeqj1G.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232373758961125515",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "人力资源",
+      "category_l3": "薪酬绩效",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "人力资源管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "人力资源相关专业硕士以上学历，中共党员",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-21T20:56:22.838487",
+      "last_seen_at": "2026-12-21T20:57:20.535224"
+    },
     {
       "id": 1215938,
       "title": "中核同心-人力资源管理岗(J31750)",
@@ -52,7 +601,7 @@
       "skills": [],
       "posted_at": "2026-12-18T08:32:39",
       "first_seen_at": "2026-12-18T20:15:31.559681",
-      "last_seen_at": "2026-12-20T20:12:51.838653"
+      "last_seen_at": "2026-12-21T20:15:30.838269"
     },
     {
       "id": 1215045,
@@ -112,57 +661,7 @@
       ],
       "posted_at": "2026-12-18T08:25:46",
       "first_seen_at": "2026-12-18T19:01:02.042535",
-      "last_seen_at": "2026-12-20T19:01:00.860846"
-    },
-    {
-      "id": 1216964,
-      "title": "人事管理1人",
-      "company": "中央广播电视总台",
-      "brand": "中央广播电视总台",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231709969685153051",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "人力资源",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [],
-      "majors": [
-        "社会学",
-        "汉语言文学",
-        "工商管理",
-        "人力资源管理"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "本科专业：社会学（030301）、汉语言文学（050101）、工商管理（120201K）、人力资源管理（120206）",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-18T02:18:00",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T19:01:06.843255"
     },
     {
       "id": 1215138,
@@ -215,7 +714,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:06:40.458132",
-      "last_seen_at": "2026-12-20T19:07:17.928461"
+      "last_seen_at": "2026-12-21T19:06:56.378098"
     },
     {
       "id": 1215115,
@@ -268,7 +767,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:05:58.256159",
-      "last_seen_at": "2026-12-20T19:07:13.991337"
+      "last_seen_at": "2026-12-21T19:06:03.131071"
     },
     {
       "id": 1213070,
@@ -327,7 +826,7 @@
       ],
       "posted_at": "2026-12-17T08:13:36",
       "first_seen_at": "2026-12-17T19:01:03.049807",
-      "last_seen_at": "2026-12-20T19:01:00.860846"
+      "last_seen_at": "2026-12-21T19:01:06.843255"
     },
     {
       "id": 1214539,
@@ -376,7 +875,7 @@
       "skills": [],
       "posted_at": "2026-12-17T07:44:19",
       "first_seen_at": "2026-12-17T20:36:20.092380",
-      "last_seen_at": "2026-12-20T20:44:23.149940"
+      "last_seen_at": "2026-12-21T20:48:22.386067"
     },
     {
       "id": 1214858,
@@ -430,7 +929,7 @@
       ],
       "posted_at": "2026-12-17T05:55:54",
       "first_seen_at": "2026-12-17T21:24:43.454045",
-      "last_seen_at": "2026-12-20T21:40:49.475339"
+      "last_seen_at": "2026-12-21T21:47:00.607857"
     },
     {
       "id": 1214135,
@@ -482,7 +981,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1212216,
@@ -541,7 +1040,7 @@
       ],
       "posted_at": "2026-12-16T09:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1211056,
@@ -592,7 +1091,7 @@
       ],
       "posted_at": "2026-12-16T08:50:50",
       "first_seen_at": "2026-12-16T19:01:02.011210",
-      "last_seen_at": "2026-12-20T19:01:00.860846"
+      "last_seen_at": "2026-12-21T19:01:06.843255"
     },
     {
       "id": 1211681,
@@ -649,7 +1148,7 @@
       ],
       "posted_at": "2026-12-16T07:15:00",
       "first_seen_at": "2026-12-16T19:47:15.056500",
-      "last_seen_at": "2026-12-20T19:51:13.412784"
+      "last_seen_at": "2026-12-21T19:53:16.966463"
     },
     {
       "id": 1212073,
@@ -708,7 +1207,7 @@
       ],
       "posted_at": "2026-12-16T03:24:53",
       "first_seen_at": "2026-12-16T20:27:10.089005",
-      "last_seen_at": "2026-12-20T20:01:18.641289"
+      "last_seen_at": "2026-12-21T20:53:14.040452"
     },
     {
       "id": 1212229,
@@ -757,7 +1256,7 @@
       "skills": [],
       "posted_at": "2026-12-16T02:45:36",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1211069,
@@ -816,7 +1315,7 @@
       ],
       "posted_at": "2026-12-16T02:17:58",
       "first_seen_at": "2026-12-16T19:01:02.011210",
-      "last_seen_at": "2026-12-20T19:01:00.860846"
+      "last_seen_at": "2026-12-21T19:01:06.843255"
     },
     {
       "id": 1212237,
@@ -873,14 +1372,14 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1211193,
       "title": "人力资源管理岗",
       "company": "中国化学工程第四建设有限公司",
       "brand": "中国化学工程第四建设",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/44lw7j7TJcehJgWc3dfATc.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=231653041135158565",
       "status": "open",
@@ -929,14 +1428,14 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:07:08.486417",
-      "last_seen_at": "2026-12-20T19:08:03.218260"
+      "last_seen_at": "2026-12-21T19:06:49.544489"
     },
     {
       "id": 1211184,
       "title": "职能管理岗（人力）",
       "company": "中国建筑第六工程局有限公司华南分公司",
       "brand": "中国建筑第六工程局有限公司华南分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1WmHdO47Wqi1Td5cI1I67Ae.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1a2U7O2f5R4D2udwwr26o22G.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=231646264448521396",
       "status": "open",
@@ -983,7 +1482,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:07:02.608331",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1211882,
@@ -1045,7 +1544,7 @@
       ],
       "posted_at": "2026-12-15T11:21:35",
       "first_seen_at": "2026-12-16T20:05:19.492707",
-      "last_seen_at": "2026-12-20T20:12:51.838653"
+      "last_seen_at": "2026-12-21T20:15:30.838269"
     },
     {
       "id": 1209990,
@@ -1100,7 +1599,7 @@
       ],
       "posted_at": "2026-12-15T08:59:52",
       "first_seen_at": "2026-12-15T20:36:21.150434",
-      "last_seen_at": "2026-12-20T20:18:49.467274"
+      "last_seen_at": "2026-12-21T20:22:23.399366"
     },
     {
       "id": 1209702,
@@ -1157,7 +1656,7 @@
       ],
       "posted_at": "2026-12-15T07:19:57",
       "first_seen_at": "2026-12-15T20:07:28.824730",
-      "last_seen_at": "2026-12-20T19:53:18.144510"
+      "last_seen_at": "2026-12-21T19:55:25.495511"
     },
     {
       "id": 1210454,
@@ -1218,7 +1717,7 @@
       ],
       "posted_at": "2026-12-15T07:17:06",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1210333,
@@ -1275,7 +1774,7 @@
       ],
       "posted_at": "2026-12-15T07:16:31",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1210163,
@@ -1326,7 +1825,7 @@
       ],
       "posted_at": "2026-12-15T05:21:51",
       "first_seen_at": "2026-12-15T20:47:14.366969",
-      "last_seen_at": "2026-12-20T20:01:18.641289"
+      "last_seen_at": "2026-12-21T20:53:14.040452"
     },
     {
       "id": 1208554,
@@ -1385,7 +1884,7 @@
       ],
       "posted_at": "2026-12-15T01:43:46",
       "first_seen_at": "2026-12-15T19:01:17.898807",
-      "last_seen_at": "2026-12-20T19:01:00.860846"
+      "last_seen_at": "2026-12-21T19:01:06.843255"
     },
     {
       "id": 1210476,
@@ -1433,7 +1932,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1210030,
@@ -1492,67 +1991,14 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:40:21.554231",
-      "last_seen_at": "2026-12-20T20:48:23.515597"
-    },
-    {
-      "id": 1216996,
-      "title": "组织人事岗(J21046)",
-      "company": "中国邮电器材集团有限公司",
-      "brand": "中国邮电器材集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1vw8We1vN1Z1K7Ept2SWwPt.png",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231408954805060897",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "人力资源",
-      "category_l3": "人力资源专员/助理",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "消费/零售"
-      ],
-      "majors": [
-        "人力资源管理"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "人力资源专业名校毕业生优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "需有较为丰富的企业人力资源管理实习经验，有国央企政府事业单位组织部实践经验者优先",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 7500,
-      "salary_max": 15000,
-      "skills": [
-        "文笔写作",
-        "PPT制作汇报能力",
-        "沟通协调能力"
-      ],
-      "posted_at": "2026-12-14T09:59:51",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:40:25.046043"
     },
     {
       "id": 1208009,
       "title": "人力资源管理（南宁）",
       "company": "中国电信南宁分公司",
       "brand": "中国电信南宁分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -1603,14 +2049,14 @@
       ],
       "posted_at": "2026-12-14T08:42:00",
       "first_seen_at": "2026-12-14T21:16:40.102624",
-      "last_seen_at": "2026-12-20T20:45:06.929918"
+      "last_seen_at": "2026-12-21T20:37:16.176642"
     },
     {
       "id": 1206917,
       "title": "人力资源管理（南宁）",
       "company": "中国电信南宁分公司",
       "brand": "中国电信南宁分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -1663,7 +2109,7 @@
       ],
       "posted_at": "2026-12-14T08:42:00",
       "first_seen_at": "2026-12-14T19:27:22.752658",
-      "last_seen_at": "2026-12-20T19:29:19.047401"
+      "last_seen_at": "2026-12-21T19:09:59.368001"
     },
     {
       "id": 1207576,
@@ -1720,7 +2166,7 @@
       ],
       "posted_at": "2026-12-14T08:37:54",
       "first_seen_at": "2026-12-14T20:50:29.308472",
-      "last_seen_at": "2026-12-20T20:54:44.358980"
+      "last_seen_at": "2026-12-21T21:00:46.203853"
     },
     {
       "id": 1207575,
@@ -1776,7 +2222,7 @@
       ],
       "posted_at": "2026-12-14T08:37:54",
       "first_seen_at": "2026-12-14T20:50:29.308472",
-      "last_seen_at": "2026-12-20T20:54:44.358980"
+      "last_seen_at": "2026-12-21T21:00:46.203853"
     },
     {
       "id": 1207574,
@@ -1832,7 +2278,7 @@
       ],
       "posted_at": "2026-12-14T08:37:54",
       "first_seen_at": "2026-12-14T20:50:29.308472",
-      "last_seen_at": "2026-12-20T20:54:44.358980"
+      "last_seen_at": "2026-12-21T21:00:46.203853"
     },
     {
       "id": 1207201,
@@ -1893,7 +2339,7 @@
       ],
       "posted_at": "2026-12-14T07:00:19",
       "first_seen_at": "2026-12-14T20:05:18.623801",
-      "last_seen_at": "2026-12-20T20:12:51.838653"
+      "last_seen_at": "2026-12-21T20:15:30.838269"
     },
     {
       "id": 1207641,
@@ -1952,7 +2398,7 @@
       ],
       "posted_at": "2026-12-14T02:36:01",
       "first_seen_at": "2026-12-14T20:54:28.314518",
-      "last_seen_at": "2026-12-20T23:26:23.569612"
+      "last_seen_at": "2026-12-21T20:56:28.854991"
     },
     {
       "id": 1207439,
@@ -2010,7 +2456,7 @@
       ],
       "posted_at": "2026-12-14T02:08:50",
       "first_seen_at": "2026-12-14T20:37:29.565165",
-      "last_seen_at": "2026-12-20T22:34:39.142862"
+      "last_seen_at": "2026-12-21T20:43:47.225018"
     },
     {
       "id": 1206250,
@@ -2068,7 +2514,7 @@
       ],
       "posted_at": "2026-12-14T02:08:50",
       "first_seen_at": "2026-12-14T19:03:38.019667",
-      "last_seen_at": "2026-12-20T19:16:17.865532"
+      "last_seen_at": "2026-12-21T19:09:12.327578"
     },
     {
       "id": 1206315,
@@ -2123,7 +2569,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:07:17.030348",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1206305,
@@ -2175,7 +2621,7 @@
       ],
       "posted_at": "2026-12-11T16:00:00",
       "first_seen_at": "2026-12-14T19:06:58.624906",
-      "last_seen_at": "2026-12-20T19:07:28.392779"
+      "last_seen_at": "2026-12-21T19:06:27.095278"
     },
     {
       "id": 1203791,
@@ -2236,7 +2682,7 @@
       ],
       "posted_at": "2026-12-11T06:35:47",
       "first_seen_at": "2026-12-11T17:42:57.532391",
-      "last_seen_at": "2026-12-20T20:50:23.793301"
+      "last_seen_at": "2026-12-21T20:52:22.211095"
     },
     {
       "id": 1203368,
@@ -2285,7 +2731,7 @@
       "skills": [],
       "posted_at": "2026-12-11T01:26:53",
       "first_seen_at": "2026-12-11T06:39:59.937779",
-      "last_seen_at": "2026-12-20T22:14:27.754147"
+      "last_seen_at": "2026-12-21T22:14:28.076697"
     },
     {
       "id": 1204012,
@@ -2338,7 +2784,7 @@
       ],
       "posted_at": "2026-12-11T00:58:20",
       "first_seen_at": "2026-12-11T19:08:26.471604",
-      "last_seen_at": "2026-12-20T19:07:48.793201"
+      "last_seen_at": "2026-12-21T19:07:52.170362"
     },
     {
       "id": 1204005,
@@ -2393,7 +2839,7 @@
       ],
       "posted_at": "2026-12-11T00:58:20",
       "first_seen_at": "2026-12-11T19:08:15.336475",
-      "last_seen_at": "2026-12-20T19:07:21.541324"
+      "last_seen_at": "2026-12-21T19:07:01.811821"
     },
     {
       "id": 1204418,
@@ -2446,7 +2892,7 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:43:50.946488",
-      "last_seen_at": "2026-12-20T20:54:23.836604"
+      "last_seen_at": "2026-12-21T20:48:23.064834"
     },
     {
       "id": 1203609,
@@ -2508,7 +2954,7 @@
       ],
       "posted_at": "2026-12-10T06:14:10",
       "first_seen_at": "2026-12-11T13:21:59.985345",
-      "last_seen_at": "2026-12-20T19:53:00.812633"
+      "last_seen_at": "2026-12-21T19:55:08.521265"
     },
     {
       "id": 1202846,
@@ -2574,7 +3020,7 @@
       ],
       "posted_at": "2026-12-10T05:58:43",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1201908,
@@ -2632,14 +3078,14 @@
       "skills": [],
       "posted_at": "2026-12-10T02:36:59",
       "first_seen_at": "2026-12-10T19:26:25.518550",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1200899,
       "title": "人力资源管理专员",
       "company": "中信重工机械股份有限公司",
       "brand": "中信重工机械",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3lPTsZaEMdn4dX1JI3UZ47m.png",
       "company_tags": [
         "soe",
         "listed"
@@ -2690,7 +3136,7 @@
       ],
       "posted_at": "2026-12-09T08:03:02",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1199308,
@@ -2744,7 +3190,7 @@
       "skills": [],
       "posted_at": "2026-12-09T04:00:00",
       "first_seen_at": "2026-12-09T19:30:36.370673",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1199267,
@@ -2798,7 +3244,7 @@
       "skills": [],
       "posted_at": "2026-12-09T04:00:00",
       "first_seen_at": "2026-12-09T19:29:12.312644",
-      "last_seen_at": "2026-12-20T19:21:02.406387"
+      "last_seen_at": "2026-12-21T19:21:42.334429"
     },
     {
       "id": 1201187,
@@ -2854,7 +3300,7 @@
       ],
       "posted_at": "2026-12-09T03:41:35",
       "first_seen_at": "2026-12-09T21:34:10.790445",
-      "last_seen_at": "2026-12-20T22:28:30.960916"
+      "last_seen_at": "2026-12-21T20:47:39.620754"
     },
     {
       "id": 1199456,
@@ -2903,7 +3349,7 @@
       "skills": [],
       "posted_at": "2026-12-09T00:00:00",
       "first_seen_at": "2026-12-09T19:30:36.121560",
-      "last_seen_at": "2026-12-20T19:08:43.347405"
+      "last_seen_at": "2026-12-21T19:48:56.099963"
     },
     {
       "id": 1199472,
@@ -2963,7 +3409,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:34:57.044859",
-      "last_seen_at": "2026-12-20T19:24:58.015826"
+      "last_seen_at": "2026-12-21T19:25:08.450062"
     },
     {
       "id": 1197041,
@@ -3016,7 +3462,7 @@
       "skills": [],
       "posted_at": "2026-12-08T08:39:29",
       "first_seen_at": "2026-12-08T19:30:36.609546",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1196976,
@@ -3069,7 +3515,7 @@
       "skills": [],
       "posted_at": "2026-12-08T08:39:29",
       "first_seen_at": "2026-12-08T19:29:11.868281",
-      "last_seen_at": "2026-12-20T19:21:02.406387"
+      "last_seen_at": "2026-12-21T19:21:42.334429"
     },
     {
       "id": 1196796,
@@ -3124,14 +3570,14 @@
       ],
       "posted_at": "2026-12-08T02:00:46",
       "first_seen_at": "2026-12-08T19:23:41.504564",
-      "last_seen_at": "2026-12-20T21:02:33.820564"
+      "last_seen_at": "2026-12-21T21:08:34.014316"
     },
     {
       "id": 1198101,
       "title": "总部管培生（人力资源）",
       "company": "中国建筑第八工程局有限公司",
       "brand": "中国建筑第八工程局",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1a2U7O2f5R4D2udwwr26o22G.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=230548247989457729",
       "status": "open",
@@ -3177,7 +3623,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1197063,
@@ -3229,7 +3675,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:30:36.609546",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1197042,
@@ -3280,7 +3726,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:30:36.609546",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1197035,
@@ -3344,7 +3790,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:30:36.609546",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1196997,
@@ -3396,7 +3842,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:29:11.868281",
-      "last_seen_at": "2026-12-20T19:21:02.406387"
+      "last_seen_at": "2026-12-21T19:21:42.334429"
     },
     {
       "id": 1196977,
@@ -3445,7 +3891,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:29:11.868281",
-      "last_seen_at": "2026-12-20T19:21:02.406387"
+      "last_seen_at": "2026-12-21T19:21:42.334429"
     },
     {
       "id": 1196970,
@@ -3509,7 +3955,7 @@
       "skills": [],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:29:11.868281",
-      "last_seen_at": "2026-12-20T19:21:02.406387"
+      "last_seen_at": "2026-12-21T19:21:42.334429"
     },
     {
       "id": 1195837,
@@ -3566,7 +4012,7 @@
       ],
       "posted_at": "2026-12-07T08:43:06",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1195874,
@@ -3622,7 +4068,7 @@
       ],
       "posted_at": "2026-12-07T08:06:46",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1194918,
@@ -3674,7 +4120,7 @@
       ],
       "posted_at": "2026-12-07T07:42:11",
       "first_seen_at": "2026-12-07T19:38:06.430427",
-      "last_seen_at": "2026-12-20T23:32:38.258963"
+      "last_seen_at": "2026-12-21T20:59:17.174705"
     },
     {
       "id": 1195900,
@@ -3730,7 +4176,7 @@
       ],
       "posted_at": "2026-12-07T05:49:49",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1195823,
@@ -3779,7 +4225,7 @@
       "skills": [],
       "posted_at": "2026-12-07T01:45:23",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1195256,
@@ -3840,7 +4286,7 @@
       ],
       "posted_at": "2026-12-07T01:32:14",
       "first_seen_at": "2026-12-07T20:11:09.823959",
-      "last_seen_at": "2026-12-20T22:30:21.922128"
+      "last_seen_at": "2026-12-21T22:30:42.941808"
     },
     {
       "id": 1195697,
@@ -3896,7 +4342,7 @@
       "skills": [],
       "posted_at": "2026-12-07T01:26:54",
       "first_seen_at": "2026-12-07T20:49:58.103504",
-      "last_seen_at": "2026-12-20T19:53:18.144510"
+      "last_seen_at": "2026-12-21T19:55:25.495511"
     },
     {
       "id": 1196044,
@@ -3941,7 +4387,7 @@
       "skills": [],
       "posted_at": "2026-12-07T01:22:14",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1194816,
@@ -3998,7 +4444,7 @@
       ],
       "posted_at": "2026-12-07T00:57:48",
       "first_seen_at": "2026-12-07T19:31:50.940634",
-      "last_seen_at": "2026-12-20T19:22:07.508657"
+      "last_seen_at": "2026-12-21T19:22:48.073359"
     },
     {
       "id": 1194398,
@@ -4056,7 +4502,7 @@
       ],
       "posted_at": "2026-12-07T00:57:48",
       "first_seen_at": "2026-12-07T19:08:34.183540",
-      "last_seen_at": "2026-12-20T19:07:50.693457"
+      "last_seen_at": "2026-12-21T19:07:59.413136"
     },
     {
       "id": 1194289,
@@ -4115,7 +4561,7 @@
       ],
       "posted_at": "2026-12-07T00:57:48",
       "first_seen_at": "2026-12-07T19:04:51.047147",
-      "last_seen_at": "2026-12-20T19:06:28.451678"
+      "last_seen_at": "2026-12-21T19:05:08.707749"
     },
     {
       "id": 1196043,
@@ -4167,7 +4613,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1195875,
@@ -4218,7 +4664,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1194633,
@@ -4269,7 +4715,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:26:19.096851",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1185331,
@@ -4323,13 +4769,12 @@
       "skills": [
         "英文口语沟通",
         "英文文档读写",
-        "阅读外文资料",
         "沟通表达能力",
         "HR 各模块基础工作内容"
       ],
       "posted_at": "2026-12-06T00:00:00",
       "first_seen_at": "2026-12-03T16:22:16.332430",
-      "last_seen_at": "2026-12-20T20:16:15.862102"
+      "last_seen_at": "2026-12-21T21:46:20.019032"
     },
     {
       "id": 1193981,
@@ -4428,7 +4873,7 @@
       ],
       "posted_at": "2026-12-04T08:15:31",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1192756,
@@ -4486,7 +4931,7 @@
       ],
       "posted_at": "2026-12-04T08:06:16",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1192408,
@@ -4545,7 +4990,7 @@
       ],
       "posted_at": "2026-12-04T03:59:00",
       "first_seen_at": "2026-12-04T19:50:17.705208",
-      "last_seen_at": "2026-12-20T19:02:06.688301"
+      "last_seen_at": "2026-12-21T19:02:28.207915"
     },
     {
       "id": 1192006,
@@ -4594,14 +5039,14 @@
       "skills": [],
       "posted_at": "2026-12-04T00:00:00",
       "first_seen_at": "2026-12-04T19:19:08.226895",
-      "last_seen_at": "2026-12-20T19:08:43.347405"
+      "last_seen_at": "2026-12-21T19:48:56.099963"
     },
     {
       "id": 1192198,
       "title": "2027届人力培训生",
       "company": "中国—东盟信息港股份有限公司",
       "brand": "中国—东盟信息港",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1P1Owj1w1Tza3m2dwOSZ65Q.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4g5otu2Ac1b41nTKJV1JBGvu.png",
       "company_tags": [
         "soe",
         "unicorn"
@@ -4653,7 +5098,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:35:11.880382",
-      "last_seen_at": "2026-12-20T19:25:08.888379"
+      "last_seen_at": "2026-12-21T19:25:19.617866"
     },
     {
       "id": 1191737,
@@ -4709,7 +5154,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:05:21.239170",
-      "last_seen_at": "2026-12-20T19:07:13.991337"
+      "last_seen_at": "2026-12-21T19:06:03.131071"
     },
     {
       "id": 1191098,
@@ -4765,7 +5210,7 @@
       ],
       "posted_at": "2026-12-03T10:23:00",
       "first_seen_at": "2026-12-03T19:20:00.920365",
-      "last_seen_at": "2026-12-20T22:12:39.702564"
+      "last_seen_at": "2026-12-21T22:14:50.239371"
     },
     {
       "id": 1191099,
@@ -4823,7 +5268,7 @@
       ],
       "posted_at": "2026-12-03T10:22:40",
       "first_seen_at": "2026-12-03T19:20:00.920365",
-      "last_seen_at": "2026-12-20T22:12:39.702564"
+      "last_seen_at": "2026-12-21T22:14:50.239371"
     },
     {
       "id": 1186965,
@@ -4881,7 +5326,7 @@
       ],
       "posted_at": "2026-12-03T06:13:46",
       "first_seen_at": "2026-12-03T17:15:04.791352",
-      "last_seen_at": "2026-12-20T20:27:05.319199"
+      "last_seen_at": "2026-12-21T20:30:37.256264"
     },
     {
       "id": 1191388,
@@ -4941,14 +5386,14 @@
       ],
       "posted_at": "2026-12-03T04:19:28.713451",
       "first_seen_at": "2026-12-03T19:43:53.542792",
-      "last_seen_at": "2026-12-20T22:18:34.386845"
+      "last_seen_at": "2026-12-21T22:19:20.552973"
     },
     {
       "id": 1185175,
       "title": "人才发展管理师-储备【2027校园招聘】",
       "company": "中国一汽",
       "brand": "中国一汽",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4dBLOq3FkFAK4vxGdL3qg4P7.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/a0k6r3i5Ohr33x1vE2NiulI.png",
       "company_tags": [
         "soe"
       ],
@@ -4994,7 +5439,7 @@
       ],
       "posted_at": "2026-12-03T02:40:42",
       "first_seen_at": "2026-12-03T16:08:22.948385",
-      "last_seen_at": "2026-12-20T22:02:09.076657"
+      "last_seen_at": "2026-12-21T19:35:19.171111"
     },
     {
       "id": 1183941,
@@ -5056,7 +5501,7 @@
       ],
       "posted_at": "2026-12-03T01:46:33",
       "first_seen_at": "2026-12-03T16:03:13.809985",
-      "last_seen_at": "2026-12-21T00:06:26.661085"
+      "last_seen_at": "2026-12-21T21:15:35.719469"
     },
     {
       "id": 1188913,
@@ -5106,7 +5551,7 @@
       ],
       "posted_at": "2026-12-02T10:29:15",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1191380,
@@ -5158,7 +5603,7 @@
       "skills": [],
       "posted_at": "2026-12-02T09:33:12",
       "first_seen_at": "2026-12-03T19:43:00.757680",
-      "last_seen_at": "2026-12-20T22:18:28.913702"
+      "last_seen_at": "2026-12-21T22:19:14.880344"
     },
     {
       "id": 1186272,
@@ -5202,7 +5647,7 @@
       "skills": [],
       "posted_at": "2026-12-02T09:14:41",
       "first_seen_at": "2026-12-03T16:41:38.547040",
-      "last_seen_at": "2026-12-20T19:26:40.913741"
+      "last_seen_at": "2026-12-21T19:27:08.055185"
     },
     {
       "id": 1189038,
@@ -5257,7 +5702,7 @@
       ],
       "posted_at": "2026-12-02T08:30:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1188555,
@@ -5300,7 +5745,7 @@
       "skills": [],
       "posted_at": "2026-12-02T05:09:39",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1191525,
@@ -5366,7 +5811,7 @@
       ],
       "posted_at": "2026-12-02T03:33:58",
       "first_seen_at": "2026-12-03T20:01:10.114646",
-      "last_seen_at": "2026-12-20T22:33:04.628393"
+      "last_seen_at": "2026-12-21T22:33:03.455071"
     },
     {
       "id": 1186217,
@@ -5425,7 +5870,7 @@
       ],
       "posted_at": "2026-12-01T17:40:15.848000",
       "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-20T19:24:53.670118"
+      "last_seen_at": "2026-12-21T19:27:16.183705"
     },
     {
       "id": 1186216,
@@ -5484,14 +5929,14 @@
       ],
       "posted_at": "2026-12-01T17:38:07.052000",
       "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-20T19:24:53.670118"
+      "last_seen_at": "2026-12-21T19:27:16.183705"
     },
     {
       "id": 1184845,
       "title": "【测试勿投】校招-管培生(J17783)",
       "company": "三生制药",
       "brand": "三生制药",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1WL5PN1enWAB4E2kLdBsiZ5.png",
       "company_tags": [
         "listed"
       ],
@@ -5535,7 +5980,7 @@
       ],
       "posted_at": "2026-12-01T09:19:16",
       "first_seen_at": "2026-12-03T16:15:16.567747",
-      "last_seen_at": "2026-12-20T19:18:50.089809"
+      "last_seen_at": "2026-12-21T19:19:01.766152"
     },
     {
       "id": 1186780,
@@ -5589,7 +6034,7 @@
       "skills": [],
       "posted_at": "2026-12-01T06:58:36",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-20T20:12:51.838653"
+      "last_seen_at": "2026-12-21T20:15:30.838269"
     },
     {
       "id": 1189692,
@@ -5694,14 +6139,14 @@
       ],
       "posted_at": "2026-12-01T02:42:16",
       "first_seen_at": "2026-12-03T19:59:31.542307",
-      "last_seen_at": "2026-12-20T22:33:29.495059"
+      "last_seen_at": "2026-12-21T22:34:32.362156"
     },
     {
       "id": 1180968,
       "title": "人力资源管理岗XJCN/管理培训生",
       "company": "中国华润有限",
       "brand": "华润",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3rTbO91wkPZc3PIeJ039jtJ3.png",
       "company_tags": [
         "listed"
       ],
@@ -5752,7 +6197,7 @@
       ],
       "posted_at": "2026-11-30T21:07:46",
       "first_seen_at": "2026-11-30T19:04:32.415623",
-      "last_seen_at": "2026-12-20T19:14:57.472306"
+      "last_seen_at": "2026-12-21T19:13:30.446650"
     },
     {
       "id": 1187179,
@@ -5811,7 +6256,7 @@
       "skills": [],
       "posted_at": "2026-11-30T17:46:28",
       "first_seen_at": "2026-12-03T17:25:52.102500",
-      "last_seen_at": "2026-12-20T19:28:22.792065"
+      "last_seen_at": "2026-12-21T19:54:58.338691"
     },
     {
       "id": 1188716,
@@ -5866,7 +6311,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1188150,
@@ -5928,7 +6373,7 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:41.135394",
-      "last_seen_at": "2026-12-20T20:57:00.686308"
+      "last_seen_at": "2026-12-21T20:54:42.142036"
     },
     {
       "id": 1188148,
@@ -5985,14 +6430,14 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:41.135394",
-      "last_seen_at": "2026-12-20T20:57:00.686308"
+      "last_seen_at": "2026-12-21T20:54:42.142036"
     },
     {
       "id": 1182441,
       "title": "2027届校招 振华T公司 组织人事岗(J49432)",
       "company": "上海振华重工集团机械设备服务有限公司",
       "brand": "上海振华重工集团机械设备服务",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Rb9Nj1qiVxT2XcE4U3OtsWw.png",
       "company_tags": [
         "soe",
         "listed"
@@ -6044,7 +6489,7 @@
       ],
       "posted_at": "2026-11-30T10:21:22",
       "first_seen_at": "2026-11-30T20:42:47.426392",
-      "last_seen_at": "2026-12-20T20:03:27.567611"
+      "last_seen_at": "2026-12-21T20:05:35.813287"
     },
     {
       "id": 1182761,
@@ -6094,7 +6539,7 @@
       "skills": [],
       "posted_at": "2026-11-30T09:29:15",
       "first_seen_at": "2026-11-30T21:11:04.104098",
-      "last_seen_at": "2026-12-20T21:15:59.173995"
+      "last_seen_at": "2026-12-21T20:06:55.783588"
     },
     {
       "id": 1184506,
@@ -6147,7 +6592,7 @@
       ],
       "posted_at": "2026-11-29T16:00:00",
       "first_seen_at": "2026-12-03T16:10:04.100402",
-      "last_seen_at": "2026-12-20T19:08:13.057928"
+      "last_seen_at": "2026-12-21T19:06:57.616740"
     },
     {
       "id": 1179020,
@@ -6206,7 +6651,7 @@
       ],
       "posted_at": "2026-11-27T18:43:45",
       "first_seen_at": "2026-11-27T22:18:53.284530",
-      "last_seen_at": "2026-12-20T19:51:13.412784"
+      "last_seen_at": "2026-12-21T19:53:16.966463"
     },
     {
       "id": 1178598,
@@ -6255,7 +6700,7 @@
       "skills": [],
       "posted_at": "2026-11-27T09:57:57",
       "first_seen_at": "2026-11-27T21:10:33.815332",
-      "last_seen_at": "2026-12-20T19:23:40.507501"
+      "last_seen_at": "2026-12-21T19:32:43.980070"
     },
     {
       "id": 1180631,
@@ -6311,7 +6756,7 @@
       "skills": [],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1177776,
@@ -6369,7 +6814,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-27T19:53:27.317910",
-      "last_seen_at": "2026-12-20T20:28:49.697803"
+      "last_seen_at": "2026-12-21T20:30:41.864168"
     },
     {
       "id": 1173950,
@@ -6424,7 +6869,7 @@
       "skills": [],
       "posted_at": "2026-11-26T16:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1173667,
@@ -6480,7 +6925,7 @@
       ],
       "posted_at": "2026-11-26T16:00:00",
       "first_seen_at": "2026-11-26T19:00:20.963373",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1176412,
@@ -6531,7 +6976,7 @@
       ],
       "posted_at": "2026-11-26T11:17:25",
       "first_seen_at": "2026-11-26T23:24:55.145369",
-      "last_seen_at": "2026-12-20T22:06:50.831631"
+      "last_seen_at": "2026-12-21T22:08:51.152142"
     },
     {
       "id": 1175949,
@@ -6582,14 +7027,14 @@
       "skills": [],
       "posted_at": "2026-11-26T10:52:04",
       "first_seen_at": "2026-11-26T21:45:28.778757",
-      "last_seen_at": "2026-12-20T23:21:18.790512"
+      "last_seen_at": "2026-12-21T20:54:39.164837"
     },
     {
       "id": 1174526,
       "title": "Recruitment Trainee",
       "company": "万宝盛华",
       "brand": "万宝盛华",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3ceKRm1A5uU04fcwi29ZKrB.png",
       "company_tags": [
         "listed"
       ],
@@ -6631,7 +7076,7 @@
       ],
       "posted_at": "2026-11-26T07:35:52",
       "first_seen_at": "2026-11-26T19:29:42.721985",
-      "last_seen_at": "2026-12-20T20:56:52.121700"
+      "last_seen_at": "2026-12-21T20:50:43.006122"
     },
     {
       "id": 1175658,
@@ -6688,7 +7133,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T21:13:29.832476",
-      "last_seen_at": "2026-12-20T19:15:25.874883"
+      "last_seen_at": "2026-12-21T19:15:38.057811"
     },
     {
       "id": 1173405,
@@ -6741,7 +7186,7 @@
       ],
       "posted_at": "2026-11-25T18:00:27",
       "first_seen_at": "2026-11-25T23:01:04.538172",
-      "last_seen_at": "2026-12-20T20:11:21.500281"
+      "last_seen_at": "2026-12-21T20:13:31.520458"
     },
     {
       "id": 1173233,
@@ -6797,7 +7242,7 @@
       ],
       "posted_at": "2026-11-25T17:41:10",
       "first_seen_at": "2026-11-25T22:20:46.457905",
-      "last_seen_at": "2026-12-20T22:14:25.173582"
+      "last_seen_at": "2026-12-21T22:14:36.283177"
     },
     {
       "id": 1172679,
@@ -6852,7 +7297,7 @@
       ],
       "posted_at": "2026-11-25T16:12:34",
       "first_seen_at": "2026-11-25T21:17:56.305456",
-      "last_seen_at": "2026-12-21T00:14:29.554313"
+      "last_seen_at": "2026-12-21T21:25:15.760692"
     },
     {
       "id": 1172672,
@@ -6906,7 +7351,7 @@
       ],
       "posted_at": "2026-11-25T16:12:34",
       "first_seen_at": "2026-11-25T21:16:11.109074",
-      "last_seen_at": "2026-12-20T20:06:14.651390"
+      "last_seen_at": "2026-12-21T19:28:25.809639"
     },
     {
       "id": 1172680,
@@ -6960,7 +7405,7 @@
       ],
       "posted_at": "2026-11-25T16:10:50",
       "first_seen_at": "2026-11-25T21:17:56.305456",
-      "last_seen_at": "2026-12-21T00:14:29.554313"
+      "last_seen_at": "2026-12-21T21:25:15.760692"
     },
     {
       "id": 1172673,
@@ -7014,7 +7459,7 @@
       ],
       "posted_at": "2026-11-25T16:10:50",
       "first_seen_at": "2026-11-25T21:16:11.109074",
-      "last_seen_at": "2026-12-20T20:06:14.651390"
+      "last_seen_at": "2026-12-21T19:28:25.809639"
     },
     {
       "id": 1173229,
@@ -7069,7 +7514,7 @@
       ],
       "posted_at": "2026-11-25T14:57:14",
       "first_seen_at": "2026-11-25T22:20:38.453172",
-      "last_seen_at": "2026-12-20T22:10:39.973275"
+      "last_seen_at": "2026-12-21T22:12:37.016280"
     },
     {
       "id": 1173066,
@@ -7135,7 +7580,57 @@
       ],
       "posted_at": "2026-11-25T14:55:55.343343",
       "first_seen_at": "2026-11-25T21:53:37.951273",
-      "last_seen_at": "2026-12-20T21:44:19.905246"
+      "last_seen_at": "2026-12-21T21:48:22.737758"
+    },
+    {
+      "id": 1171377,
+      "title": "运营管理方向-人力资源",
+      "company": "上汽集团",
+      "brand": "上汽集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2kH7a2jefP02MMu5T2gdc8O.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://saic-recruit.saicmotor.com/recruit/pc#/position/1920",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "人力资源",
+      "category_l3": "人力资源专员/助理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "心理学",
+        "机械类",
+        "人力资源管理"
+      ],
+      "graduation_requirement": "2027届应届毕业生；",
+      "major_requirement": "大学本科及以上学历，汽车类、机械类等理工科专业或人力资源、企业管理、心理学等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语CET-6或同等英语证书",
+        "英语听说读写能力"
+      ],
+      "posted_at": "2026-11-25T14:31:00",
+      "first_seen_at": "2026-11-25T19:37:22.906413",
+      "last_seen_at": "2026-12-21T21:06:22.679955"
     },
     {
       "id": 1172170,
@@ -7182,7 +7677,7 @@
       ],
       "posted_at": "2026-11-25T11:11:11",
       "first_seen_at": "2026-11-25T20:32:05.724603",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1172618,
@@ -7238,7 +7733,7 @@
       ],
       "posted_at": "2026-11-25T09:12:23",
       "first_seen_at": "2026-11-25T21:07:45.509853",
-      "last_seen_at": "2026-12-20T19:08:06.311483"
+      "last_seen_at": "2026-12-21T19:06:51.462016"
     },
     {
       "id": 1173228,
@@ -7296,14 +7791,14 @@
       ],
       "posted_at": "2026-11-25T08:54:25",
       "first_seen_at": "2026-11-25T22:20:35.681117",
-      "last_seen_at": "2026-12-20T20:54:28.396606"
+      "last_seen_at": "2026-12-21T21:00:29.929994"
     },
     {
       "id": 1170482,
       "title": "计算机类相关专业-人事共享",
       "company": "东风汽车集团有限公司",
       "brand": "东风汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Kkc6Q1UHNJF2R5Eqq3lmL8b.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Trwe9Ydxv93iOZbm2LHCRD.png",
       "company_tags": [
         "soe",
         "listed"
@@ -7350,7 +7845,7 @@
       ],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T19:00:17.252539",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1169804,
@@ -7404,7 +7899,7 @@
       "skills": [],
       "posted_at": "2026-11-24T21:11:53",
       "first_seen_at": "2026-11-24T23:17:36.584390",
-      "last_seen_at": "2026-12-20T22:31:35.672230"
+      "last_seen_at": "2026-12-21T22:33:38.216591"
     },
     {
       "id": 1169814,
@@ -7462,66 +7957,7 @@
       "skills": [],
       "posted_at": "2026-11-24T21:00:18",
       "first_seen_at": "2026-11-24T23:17:36.584390",
-      "last_seen_at": "2026-12-20T22:31:35.672230"
-    },
-    {
-      "id": 1169584,
-      "title": "象屿股份总部人力管培生（招聘与HRBP方向）(J17960)",
-      "company": "象屿股份",
-      "brand": "象屿股份",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://xiangyu.zhiye.com/campus/detail?jobAdId=7343061d-b260-4d5d-99d4-c70394a7f8ce",
-      "status": "open",
-      "cities": [
-        "厦门"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "福建",
-          "city": "厦门"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "人力资源",
-      "category_l3": "招聘",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "交通/物流"
-      ],
-      "majors": [
-        "统计学",
-        "应用统计学",
-        "人力资源管理"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上学历，人力资源管理、统计学、应用统计等相关专业优先；具备人力资源与统计/数据分析复合背景者优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "招聘全流程及人力资源三支柱",
-        "数据敏感度和分析能力",
-        "AI工具应用能力",
-        "国际化沟通与协作能力",
-        "英语听说读写"
-      ],
-      "posted_at": "2026-11-24T15:47:13",
-      "first_seen_at": "2026-11-24T22:34:02.097285",
-      "last_seen_at": "2026-12-20T22:36:21.963865"
+      "last_seen_at": "2026-12-21T22:33:38.216591"
     },
     {
       "id": 1168830,
@@ -7579,7 +8015,7 @@
       ],
       "posted_at": "2026-11-24T14:34:48",
       "first_seen_at": "2026-11-24T20:57:10.003550",
-      "last_seen_at": "2026-12-20T19:21:56.609113"
+      "last_seen_at": "2026-12-21T19:22:37.308841"
     },
     {
       "id": 1169580,
@@ -7634,7 +8070,7 @@
       ],
       "posted_at": "2026-11-24T10:07:07",
       "first_seen_at": "2026-11-24T22:27:14.402904",
-      "last_seen_at": "2026-12-20T22:26:33.242338"
+      "last_seen_at": "2026-12-21T22:27:13.078718"
     },
     {
       "id": 1169297,
@@ -7688,7 +8124,7 @@
       ],
       "posted_at": "2026-11-24T08:49:43",
       "first_seen_at": "2026-11-24T21:40:43.543962",
-      "last_seen_at": "2026-12-20T20:18:49.132771"
+      "last_seen_at": "2026-12-21T19:35:31.239590"
     },
     {
       "id": 1166106,
@@ -7746,7 +8182,7 @@
       ],
       "posted_at": "2026-11-23T18:01:11",
       "first_seen_at": "2026-11-23T22:05:09.859614",
-      "last_seen_at": "2026-12-20T22:08:25.169268"
+      "last_seen_at": "2026-12-21T22:08:27.394295"
     },
     {
       "id": 1166180,
@@ -7803,7 +8239,7 @@
       ],
       "posted_at": "2026-11-23T17:12:08",
       "first_seen_at": "2026-11-23T22:28:07.223874",
-      "last_seen_at": "2026-12-20T20:15:01.670221"
+      "last_seen_at": "2026-12-21T20:18:16.771138"
     },
     {
       "id": 1165824,
@@ -7855,7 +8291,7 @@
       "skills": [],
       "posted_at": "2026-11-23T15:27:28",
       "first_seen_at": "2026-11-23T21:49:36.552012",
-      "last_seen_at": "2026-12-20T19:12:59.828102"
+      "last_seen_at": "2026-12-21T19:06:44.915718"
     },
     {
       "id": 1165592,
@@ -7905,7 +8341,7 @@
       "skills": [],
       "posted_at": "2026-11-23T14:04:07",
       "first_seen_at": "2026-11-23T21:25:51.661073",
-      "last_seen_at": "2026-12-20T21:15:59.173995"
+      "last_seen_at": "2026-12-21T20:06:55.783588"
     },
     {
       "id": 1163138,
@@ -8078,7 +8514,7 @@
       ],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-23T19:04:34.539542",
-      "last_seen_at": "2026-12-20T20:13:19.880973"
+      "last_seen_at": "2026-12-21T20:51:04.048827"
     },
     {
       "id": 1162702,
@@ -8128,7 +8564,7 @@
       "skills": [],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1162693,
@@ -8175,7 +8611,7 @@
       "skills": [],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1162686,
@@ -8225,7 +8661,7 @@
       "skills": [],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1162650,
@@ -8272,7 +8708,7 @@
       "skills": [],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1162648,
@@ -8319,7 +8755,7 @@
       "skills": [],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1162621,
@@ -8366,7 +8802,7 @@
       "skills": [],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-22T19:00:23.157948",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     }
   ]
 }
